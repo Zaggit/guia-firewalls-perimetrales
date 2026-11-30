@@ -25,7 +25,7 @@ export default defineConfig({
     // Barra lateral organizada en 2 bloques
     sidebar: [
       {
-        text: '📘 Fundamentos',
+        text: 'Fundamentos',
         collapsed: false,
         items: [
           { text: '¿Qué es un firewall perimetral?', link: '/fundamentos/introduccion' },
@@ -33,7 +33,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🛠️ Despliegue y Reglas',
+        text: 'Despliegue y reglas',
         collapsed: false,
         items: [
           { text: 'Instalación de pfSense', link: '/despliegue/instalacion-pfsense' },

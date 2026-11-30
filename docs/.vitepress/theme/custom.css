@@ -1,0 +1,235 @@
+/* ===== Tema "rack y latiguillos": colores de cable de una sala de servidores ===== */
+:root {
+  --cable-wan: #c8102e;
+  --cable-lan: #0b5cad;
+  --cable-dmz: #e8a200;
+  --steel: #5a6672;
+  --status-pass: #237a3b;
+  --wan-soft: rgba(200, 16, 46, .10);
+  --dmz-soft: rgba(232, 162, 0, .18);
+  --pass-soft: rgba(35, 122, 59, .12);
+
+  --font-display: 'Archivo Variable', 'Archivo', 'Arial Narrow', sans-serif;
+  --vp-font-family-base: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --vp-c-bg: #eef1f4;
+  --vp-c-bg-alt: #e4e9ee;
+  --vp-c-bg-soft: #dde3e9;
+  --vp-c-bg-elv: #f8fafb;
+  --vp-c-text-1: #17212b;
+  --vp-c-text-2: #44505c;
+  --vp-c-text-3: #6b7681;
+  --vp-c-divider: #cdd5dc;
+  --vp-c-gutter: #d5dce2;
+  --vp-c-border: #c2cbd3;
+
+  --vp-c-brand-1: #0b5cad;
+  --vp-c-brand-2: #094d91;
+  --vp-c-brand-3: #0b5cad;
+  --vp-c-brand-soft: rgba(11, 92, 173, .10);
+
+  --vp-home-hero-name-color: var(--vp-c-text-1);
+  --vp-home-hero-name-background: none;
+  --vp-home-hero-image-background-image: none;
+
+  --vp-button-brand-bg: var(--vp-c-text-1);
+  --vp-button-brand-border: var(--vp-c-text-1);
+  --vp-button-brand-text: #fff;
+  --vp-button-brand-hover-bg: var(--cable-lan);
+  --vp-button-brand-hover-border: var(--cable-lan);
+  --vp-button-brand-hover-text: #fff;
+  --vp-button-brand-active-bg: var(--vp-c-brand-2);
+  --vp-button-alt-bg: transparent;
+  --vp-button-alt-border: var(--vp-c-text-1);
+  --vp-button-alt-text: var(--vp-c-text-1);
+  --vp-button-alt-hover-bg: var(--vp-c-bg-elv);
+  --vp-button-alt-hover-border: var(--vp-c-text-1);
+  --vp-button-alt-hover-text: var(--vp-c-text-1);
+
+  --vp-code-block-bg: #1b2530;
+  --vp-code-bg: rgba(90, 102, 114, .13);
+  --vp-code-color: #0d3f73;
+
+  --vp-custom-block-tip-bg: var(--vp-c-bg-elv);
+  --vp-custom-block-info-bg: var(--vp-c-bg-elv);
+  --vp-custom-block-warning-bg: var(--vp-c-bg-elv);
+  --vp-custom-block-danger-bg: var(--vp-c-bg-elv);
+  --vp-custom-block-tip-text: var(--vp-c-text-1);
+  --vp-custom-block-info-text: var(--vp-c-text-1);
+  --vp-custom-block-warning-text: var(--vp-c-text-1);
+  --vp-custom-block-danger-text: var(--vp-c-text-1);
+}
+
+.dark {
+  --cable-wan: #ff5d6c;
+  --cable-lan: #5aa2ee;
+  --cable-dmz: #f5b934;
+  --steel: #8a96a2;
+  --status-pass: #4cc06d;
+  --vp-c-bg: #141b22;
+  --vp-c-bg-alt: #10161c;
+  --vp-c-bg-soft: #1c252e;
+  --vp-c-bg-elv: #19222b;
+  --vp-c-text-1: #e6ebef;
+  --vp-c-text-2: #aab5bf;
+  --vp-c-text-3: #7d8994;
+  --vp-c-divider: #27323c;
+  --vp-c-gutter: #0e1419;
+  --vp-c-brand-1: #5aa2ee;
+  --vp-c-brand-2: #7cb6f2;
+  --vp-c-brand-3: #2f7fd0;
+  --vp-c-brand-soft: rgba(90, 162, 238, .14);
+  --vp-button-brand-bg: #e6ebef;
+  --vp-button-brand-border: #e6ebef;
+  --vp-button-brand-text: #141b22;
+  --vp-button-brand-hover-text: #fff;
+  --vp-code-color: #9cc8f5;
+}
+
+/* ---------- Tipografía ---------- */
+.vp-doc h1, .vp-doc h2, .vp-doc h3,
+.VPHero .name, .VPHero .text,
+.VPNavBarTitle .title, .VPFeature .title {
+  font-family: var(--font-display);
+}
+.vp-doc h1 {
+  font-variation-settings: 'wdth' 125;
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+}
+.vp-doc h2 {
+  font-variation-settings: 'wdth' 115;
+  font-weight: 750;
+  font-size: 25px;
+  letter-spacing: -.01em;
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 56px;
+}
+.vp-doc h2::before {
+  content: '';
+  display: block;
+  width: 44px;
+  height: 4px;
+  margin-bottom: 14px;
+  border-radius: 2px;
+  background: var(--cable-lan);
+}
+.vp-doc h3 { font-variation-settings: 'wdth' 108; font-weight: 700; }
+.vp-doc p, .vp-doc li { font-size: 16.5px; line-height: 1.7; }
+.vp-doc :not(pre) > code { border-radius: 3px; }
+
+/* ---------- Barra superior ---------- */
+.VPNav { border-top: 4px solid var(--cable-lan); }
+.VPNavBar .divider-line { background-color: var(--vp-c-divider); }
+.VPNavBarTitle .title {
+  font-variation-settings: 'wdth' 118;
+  font-weight: 800;
+  letter-spacing: -.01em;
+}
+.VPNavBarMenuLink { font-weight: 600 !important; }
+.VPNavBarMenuLink.active { box-shadow: inset 0 -3px 0 var(--cable-lan); }
+
+/* ---------- Portada ---------- */
+.VPHero .name {
+  font-variation-settings: 'wdth' 125;
+  font-weight: 850;
+  letter-spacing: -.03em;
+  line-height: 1.02 !important;
+}
+.VPHero .text {
+  font-variation-settings: 'wdth' 100;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+  line-height: 1.15 !important;
+}
+.VPHero .tagline { color: var(--vp-c-text-2); max-width: 520px; }
+.VPHero .image-container { width: 100% !important; height: auto !important; transform: none !important; display: flex; justify-content: center; }
+.VPHero .image-bg { display: none; }
+@media (min-width: 960px) {
+  .VPHero.has-image .container { align-items: center; gap: 40px; }
+  .VPHero .image { margin: 0 !important; }
+  .VPHero .name, .VPHero .text { max-width: 600px; }
+  .VPHero .name { font-size: 64px !important; }
+  .VPHero .text { font-size: 40px !important; }
+}
+.VPButton { border-radius: 4px !important; font-weight: 700 !important; }
+
+/* Características: una raya del color del cable en lugar de tarjetas */
+.VPFeatures .VPFeature {
+  border: 0;
+  border-top: 5px solid var(--card-cable, var(--steel));
+  border-radius: 0;
+  background: transparent;
+}
+.VPFeatures .VPFeature .box { padding: 18px 4px 8px; }
+.VPFeatures .VPFeature .title { font-variation-settings: 'wdth' 112; font-weight: 750; font-size: 18px; }
+.VPFeatures .VPFeature .details { font-size: 15px; }
+.VPFeatures .VPFeature .link-text-value { font-weight: 700; }
+.VPFeatures .item:nth-child(1) .VPFeature { --card-cable: var(--cable-lan); }
+.VPFeatures .item:nth-child(2) .VPFeature { --card-cable: var(--steel); }
+.VPFeatures .item:nth-child(3) .VPFeature { --card-cable: var(--cable-wan); }
+.VPFeatures .item:nth-child(4) .VPFeature { --card-cable: var(--cable-dmz); }
+.VPFeatures .VPFeature:hover { background: var(--vp-c-bg-elv); }
+
+/* ---------- Barra lateral: cada bloque con su color de cable ---------- */
+.VPSidebar { border-right: 1px solid var(--vp-c-divider); }
+.VPSidebarItem.level-0 > .item > .text,
+.VPSidebarItem.level-0 > .item .text:first-child {
+  font-family: var(--font-display);
+  font-variation-settings: 'wdth' 112;
+  font-weight: 750;
+}
+.VPSidebar .group .VPSidebarItem.level-0 { border-left: 4px solid var(--cable-lan); padding-left: 14px; }
+.VPSidebar .group ~ .group .VPSidebarItem.level-0 { border-left-color: var(--cable-wan); }
+.VPSidebarItem.is-active > .item .link > .text { font-weight: 700; color: var(--vp-c-text-1); }
+
+/* ---------- Avisos: franja del color del cable ---------- */
+.custom-block {
+  border: 1px solid var(--vp-c-divider);
+  border-left: 6px solid var(--block-cable);
+  border-radius: 4px;
+}
+.custom-block .custom-block-title {
+  font-family: var(--font-display);
+  font-variation-settings: 'wdth' 112;
+  font-weight: 750;
+  color: var(--block-cable);
+}
+.custom-block.tip { --block-cable: var(--cable-lan); }
+.custom-block.info { --block-cable: var(--steel); }
+.custom-block.warning { --block-cable: #b07a00; }
+.dark .custom-block.warning { --block-cable: var(--cable-dmz); }
+.custom-block.warning { border-left-color: var(--cable-dmz); }
+.custom-block.danger { --block-cable: var(--cable-wan); }
+
+/* ---------- Tablas y código ---------- */
+.vp-doc table { border-radius: 4px; overflow: hidden; }
+.vp-doc th { background: var(--vp-c-text-1); color: var(--vp-c-bg); font-weight: 600; border-color: var(--vp-c-text-1); }
+.dark .vp-doc th { background: #2a3642; color: var(--vp-c-text-1); border-color: #2a3642; }
+.vp-doc tr { background: var(--vp-c-bg-elv); }
+.vp-doc tr:nth-child(2n) { background: var(--vp-c-bg); }
+.vp-doc div[class*='language-'] { border-radius: 4px; }
+.vp-doc img { border-radius: 4px; }
+html:not(.dark) .vp-doc div[class*='language-'] { --vp-code-block-bg: #1b2530; }
+html:not(.dark) .vp-doc div[class*='language-'] .shiki span { color: var(--shiki-dark, inherit) !important; }
+html:not(.dark) .vp-doc div[class*='language-'] > span.lang { color: #8a96a2; }
+html:not(.dark) .vp-doc div[class*='language-'] code { color: #dfe6ec; }
+
+/* Foco de teclado visible */
+a:focus-visible, button:focus-visible { outline: 2px solid var(--cable-lan); outline-offset: 2px; }
+
+/* Móvil: el probador va debajo del texto de la portada */
+@media (max-width: 959px) {
+  .VPHero.has-image .container { display: flex; flex-direction: column; }
+  .VPHero .main { order: 1; }
+  .VPHero .image { order: 2; margin: 40px 0 0 !important; }
+  .VPHero .name { font-size: 44px !important; }
+  .VPHero .text { font-size: 28px !important; }
+}
+
+.vp-doc .custom-block { border: 1px solid var(--vp-c-divider); border-left: 6px solid var(--block-cable) !important; }
+.vp-doc .custom-block.warning { border-left-color: var(--cable-dmz) !important; }
